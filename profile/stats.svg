@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Alexandros Sigaras' GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  (last year) : 1216, Total PRs: 1955, Total Issues: 7765, Contributed to (last year): 255</desc>
+        <desc id="descId">Total Commits  (last year) : 1231, Total PRs: 1969, Total Issues: 7776, Contributed to (last year): 255</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 77.59821871252443;
+        stroke-dashoffset: 77.53962435180418;
       }
     }
   
